@@ -1,0 +1,19 @@
+# --- Git-Auto Pro: sensitive files (auto-managed) ---
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+# --- end Git-Auto Pro ---
